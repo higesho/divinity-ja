@@ -17,6 +17,8 @@ void *iat_hook_mod(HMODULE mod, const char *dll, const char *func, void *repl);
 void *iat_hook(const char *dll, const char *func, void *repl);
 void patch_bytes(u32 at, const void *b, int n);
 
+void moviesub_init(void);
+
 /* archive.c */
 const char *jp_archive_path(void);      /* builds the patch archive on first use; NULL on failure */
 extern char g_game_dir[MAX_PATH];        /* ...\divinity2_dev_cut\ (with trailing backslash) */

@@ -153,6 +153,7 @@ static void init(void)
 {
     if (!is_target()) return;
     patch_ellipsis();
+    moviesub_init();
     o_CreateFileA = iat_hook("KERNEL32.dll", "CreateFileA", h_CreateFileA);
     o_GetFileAttributesA = iat_hook("KERNEL32.dll", "GetFileAttributesA", h_GetFileAttributesA);
     o_FindFirstFileA = iat_hook("KERNEL32.dll", "FindFirstFileA", h_FindFirstFileA);
