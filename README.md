@@ -11,7 +11,9 @@
 |---|---|---|
 | Divine Divinity | 公開中 | https://higesho.github.io/divinedivinity-ja/ |
 | Beyond Divinity | 公開中 | https://higesho.github.io/beyonddivinity-ja/ |
+| Divinity II: Developer's Cut | 公開中 | https://higesho.github.io/divinity-ja/divinity2/ |
 
 ## 権利
 
-- Divine Divinity、Beyond Divinity は Larian Studios の商標です。ゲームの画像・文章の権利は原作の権利者にあります。
+- Divine Divinity、Beyond Divinity、Divinity II は Larian Studios の商標です。ゲームの画像・文章の権利は原作の権利者にあります。
+- `src/` にあるプログラムのソースは MIT ライセンスです（LICENSE）。
