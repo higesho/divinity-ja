@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ディヴィニティ：ドラゴン・コマンダー 日本語化パッチ — ディヴィニティ シリーズ 日本語化プロジェクト</title>
+<meta name="description" content="Steam 版 Divinity: Dragon Commander を日本語で遊べるようにする、非公式のファンメイドパッチ。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ディヴィニティ：ドラゴン・コマンダー 日本語化パッチ">
+<meta property="og:description" content="Steam 版 Divinity: Dragon Commander を日本語で遊べるようにする、非公式のファンメイドパッチ。">
+<meta property="og:url" content="https://higesho.github.io/divinity-ja/dragoncommander/">
+<meta property="og:image" content="https://higesho.github.io/divinity-ja/dragoncommander/img/title.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="jpn" id="jpn"><div class="jpn-band"><a class="jpn-home" href="https://higesho.github.io/ja/">日本語化プロジェクト</a></div></header>
+<script src="https://higesho.github.io/ja/nav.js"></script>
+
+<main class="band">
+<section class="hero">
+<p class="sub">Divinity: Dragon Commander</p>
+<h1>ディヴィニティ：ドラゴン・コマンダー 日本語化パッチ</h1>
+<p class="tag">Steam 版の「Divinity: Dragon Commander」を日本語で遊べるようにする、非公式のファンメイドパッチです。
+レイヴン号での会話と選択肢、評議会の法案、姫や将軍たちとのやりとり、新聞、カードや研究、ユニットの説明、戦略マップの国名、戦闘画面、メニューや設定などを日本語にしています。
+台詞のあるムービーとチュートリアル動画には日本語の字幕が出ます。
+ゲームのフォルダにファイルを置くだけで日本語になり、消せば英語に戻ります。</p>
+<p><a class="dl" href="https://github.com/higesho/divinity-ja/releases/tag/dragoncommander-v1.0">ダウンロード（GitHub）</a></p>
+</section>
+
+<div class="text">
+<h2>どんなゲーム？</h2>
+<p>ドラゴン・コマンダーは、ラリアン・スタジオが 2013年に出した、戦略シミュレーションとリアルタイムストラテジーと RPG をひとつにしたゲームです。</p>
+<p>舞台はリヴェロン。皇帝シグルドが殺され、その子どもたちが玉座を奪い合って世界は戦火に包まれます。
+魔術師マクソスに見出された主人公は、皇帝と竜の化身とのあいだに生まれた「半竜の王子」。空飛ぶ指揮艦レイヴン号を拠点に、帝国の再統一をめざします。</p>
+<p>戦略マップで軍を動かし、戦場では部隊を指揮しながら、自らも竜に変身して空から戦います。
+船ではドワーフ、エルフ、リザード、アンデッド、インプの評議員たちと政治を論じ、四人の姫のひとりと結婚し、将軍たちの悩みに耳を傾けます。皮肉とユーモアの効いた会話は、シリーズならではの楽しみです。</p>
+</div>
+
+<h2>画面</h2>
+<div class="shots wide">
+  <figure><img src="img/title.jpg" alt="タイトル画面" loading="lazy"><figcaption>タイトル</figcaption></figure>
+  <figure><img src="img/talk.jpg" alt="マクソスと話す画面" loading="lazy"><figcaption>人物との会話</figcaption></figure>
+  <figure><img src="img/news.jpg" alt="リヴェロン・タイムズの紙面" loading="lazy"><figcaption>新聞</figcaption></figure>
+  <figure><img src="img/map.jpg" alt="戦略マップの画面" loading="lazy"><figcaption>戦略マップ</figcaption></figure>
+  <figure><img src="img/battle.jpg" alt="戦闘の画面" loading="lazy"><figcaption>戦闘</figcaption></figure>
+  <figure><img src="img/options.jpg" alt="ゲームプレイの設定の画面" loading="lazy"><figcaption>設定</figcaption></figure>
+  <figure><img src="img/movie.jpg" alt="オープニングのムービーと日本語字幕" loading="lazy"><figcaption>ムービーの字幕</figcaption></figure>
+</div>
+
+<div class="text">
+<h2>入れ方</h2>
+<ol>
+<li>ダウンロードした <code>DragonCommander_JP.zip</code> を展開します。</li>
+<li>中の <code>Shipping</code> フォルダを、ゲームのフォルダにそのまま重ねます。ゲームの <code>Shipping</code> フォルダ（<code>DCApp.exe</code> があるフォルダ）に <code>dinput8.dll</code> と <code>DragonCommander_JP</code> フォルダが入れば正しい場所です。Steam のライブラリでゲームを右クリックし、「管理」→「ローカルファイルを閲覧」を選ぶと、ゲームのフォルダが開きます。</li>
+<li>いつもどおり Steam から起動します。</li>
+</ol>
+<p>ゲームのファイルは書き換えません。起動したときに、日本語の文章と地図の文字を入れたデータを <code>%LOCALAPPDATA%\DragonCommanderJP</code> に作ります。最初の起動のときに「ムービーの字幕」の設定を一度だけオンにします。</p>
+
+<h2>外し方</h2>
+<p><code>Shipping</code> フォルダから <code>dinput8.dll</code> と <code>DragonCommander_JP</code> フォルダを消すと、英語版に戻ります。<code>%LOCALAPPDATA%\DragonCommanderJP</code> フォルダも消してかまいません。</p>
+<p>セーブデータは英語版と共通です。</p>
+
+<h2>遊ぶときの注意</h2>
+<ul>
+<li>声と、絵や動画として描かれた文字（タイトルのロゴ、チュートリアル動画に映る画面など）は英語のままです。</li>
+<li>操作設定に出るキーの名前（Left Mouse Button など）は英語のままです。</li>
+<li>訳文は <code>Shipping\DragonCommander_JP\text_ja.txt</code>（UTF-8、タブ区切り）にあります。書き換えると次の起動から反映されます。</li>
+</ul>
+
+<h2>ご意見・誤訳の報告</h2>
+<p>誤訳や不自然な訳、表示の崩れに気づいたら、<a href="https://github.com/higesho/divinity-ja/issues">GitHub の Issues</a> で教えてください。</p>
+
+<h2>クレジット</h2>
+<ul>
+<li>Divinity と Dragon Commander は Larian Studios の商標です。ゲームの画像・文章の権利は原作の権利者にあります。</li>
+<li>配布物には、原作のプログラムやデータは入っていません。</li>
+<li>日本語の表示と地図の文字には <a href="https://github.com/googlefonts/morisawa-biz-ud-gothic">BIZ UDPゴシック</a>（SIL Open Font License 1.1）を使っています。ライセンスは zip の中の <code>OFL.txt</code> にあります。</li>
+<li>このパッチの使用は自己責任でお願いします。</li>
+</ul>
+
+<h2>更新履歴</h2>
+<ul>
+<li>v1.0（2026-12-18）… 最初の公開。</li>
+</ul>
+</div>
+</main>
+
+<footer class="foot"><div class="band">
+  <p>非公式のファン翻訳です。開発元・販売元とは関係ありません。</p>
+  <p>Divinity と Dragon Commander は Larian Studios の商標です。ゲームの画像・文章の権利は原作の権利者にあります。</p>
+</div></footer>
+</body>
+</html>
